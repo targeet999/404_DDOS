@@ -2,6 +2,6 @@
 
 # " pkg install python "
 
-#" git clone https://github.com/targeet999/404_DDOS.git
+# " git clone https://github.com/targeet999/404_DDOS.git
 
-password for inbox me " @TARGEET404 "
+# " password for inbox me " @TARGEET404 "
